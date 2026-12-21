@@ -6,13 +6,25 @@ This is where I share my projects, guides and updates. Each project has its own 
 
 | Project | Description | Version | Languages |
 | --- | --- | --- | --- |
-| [Luma](#luma) | In-game trainer for Ren’Py visual novels | [2.1](https://github.com/VirtualChild003/virtualik-projects/releases/tag/luma-v2.1) | RU / EN |
+| [Luma](#luma) | In-game trainer for Ren’Py visual novels | [2.4](https://virtualchild003.github.io/virtualik-projects/en-index.html#updates) | RU / EN |
 
 ## Luma
 
-Edit your name, money and relationships while playing a visual novel. Press F8 to see the stats available in your game.
+Press F8 to edit money and relationships, review the effects of your choices and open the gallery while you play.
 
-[**Download ZIP**](https://github.com/VirtualChild003/virtualik-projects/releases/download/luma-v2.1/Luma-2.1.zip) · [**zz_Luma_F8.rpy**](https://github.com/VirtualChild003/virtualik-projects/releases/download/luma-v2.1/zz_Luma_F8.rpy) · [User guide](luma-README-EN.txt)
+[**Download ZIP**](https://virtualchild003.github.io/virtualik-projects/Luma-2.4.zip) · [**zz_Luma_F8.rpy**](https://virtualchild003.github.io/virtualik-projects/zz_Luma_F8.rpy) · [User guide](luma-README-EN.txt)
+
+### Video guide
+
+[![Watch the guide](luma-cover.jpg)](https://virtualchild003.github.io/virtualik-projects/en-index.html#video)
+
+[**Watch the guide · 2:14**](https://virtualchild003.github.io/virtualik-projects/en-index.html#video) · [MP4](https://virtualchild003.github.io/virtualik-projects/Luma-2.4-RenPy-Trainer.mp4) · [RU · SRT](https://virtualchild003.github.io/virtualik-projects/Luma-2.4-RenPy-Trainer.ru.srt) · [EN · SRT](https://virtualchild003.github.io/virtualik-projects/Luma-2.4-RenPy-Trainer.en.srt)
+
+### New in 2.4
+
+Relationships now groups stats by character. Last choice shows observed changes and can estimate alternative outcomes. Gallery mode is opt-in. The scanner recognizes more currencies, resources and inventory items.
+
+If Luma misses a stat, select All and enter its value, such as =20. Choose Snapshot → Keep. Change the amount in the game and search the selection for the new value. Repeat if several matches remain.
 
 ![Luma menu in English](luma-menu-en.png)
 
@@ -20,7 +32,7 @@ Edit your name, money and relationships while playing a visual novel. Press F8 t
 
 - **Custom categories** — Found your currency under x17? Use the pencil to label it “Tokens” and add it to Money.
 - **Compare saves** — Pick two slots to see which numbers and flags changed between saves.
-- **Choice feedback** — See up to four changes on screen after a choice. You can turn these hints off in settings.
+- **Choice feedback** — Click your reply to see what changed. Select another reply to preview its possible effects when available.
 - Search by value, take snapshots, save favorites and presets, freeze stats and undo edits from history.
 
 ### Install
@@ -73,7 +85,7 @@ If Luma helped you, you can support development on [DonationAlerts](https://www.
 
 ### Scene gallery
 
-Press F8 → Gallery → Unlock scenes → Done. Reopen the in-game gallery and choose a character. At the main menu, F8 opens the gallery settings directly.
+Press F8 → Gallery → Unlock gallery and scenes → OK. Reopen the in-game gallery and choose a character. At the main menu, F8 opens the gallery settings directly.
 
 The mode lasts until you quit the game. Click Turn off to restore normal restrictions. Luma does not mark the story as complete. It supports standard Ren’Py replays, images gated by viewing history and some custom collections, including Eden Chapter 5. Custom galleries may keep some scenes locked.
 

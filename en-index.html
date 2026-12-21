@@ -1,14 +1,14 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Virtualik Projects · Luma 2.1</title><meta name="description" content="Edit your name, money and relationships while playing a visual novel. Press F8 to see the stats available in your game.">
+<title>Virtualik Projects · Luma 2.4</title><meta name="description" content="Press F8 to edit money and relationships, review the effects of your choices and open the gallery while you play.">
 <meta name="theme-color" content="#100f18"><link rel="icon" href="v.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css"><script src="page.js" defer></script>
-<meta property="og:image" content="https://virtualchild003.github.io/virtualik-projects/luma-menu-en.png"><link rel="alternate" hreflang="ru" href="https://virtualchild003.github.io/virtualik-projects/"><link rel="alternate" hreflang="en" href="https://virtualchild003.github.io/virtualik-projects/en-index.html">
+<link rel="stylesheet" href="style.css?v=24"><script src="page.js?v=24" defer></script>
+<meta property="og:image" content="https://virtualchild003.github.io/virtualik-projects/luma-cover.jpg"><link rel="alternate" hreflang="ru" href="https://virtualchild003.github.io/virtualik-projects/"><link rel="alternate" hreflang="en" href="https://virtualchild003.github.io/virtualik-projects/en-index.html">
 </head>
 <body id="top">
 <header><div class="wrap row"><a class="brand" href="#top"><img src="v.svg" alt="">Virtualik</a>
-<nav><a href="#projects">Projects</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav>
+<nav><a href="#projects">Projects</a><a href="#video">Video</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav>
 <div class="tools"><div class="lang" role="group" aria-label="Language">
 <a href="index.html" lang="ru" >RU</a>
 <a href="en-index.html" lang="en" aria-current="page">EN</a>
@@ -18,13 +18,13 @@
 <section class="hero" id="projects" aria-label="Virtualik Projects">
 <div class="intro">
 <div class="meta">Trainer for Ren’Py 7 and 8</div>
-<h1>Luma <small>v2.1</small></h1>
-<p>Edit your name, money and relationships while playing a visual novel. Press F8 to see the stats available in your game.</p>
+<h1>Luma <small>v2.4</small></h1>
+<p>Press F8 to edit money and relationships, review the effects of your choices and open the gallery while you play.</p>
 <div class="actions">
-<a class="btn primary" download href="https://github.com/VirtualChild003/virtualik-projects/releases/download/luma-v2.1/Luma-2.1.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download ZIP</a>
-<a class="btn" download href="https://github.com/VirtualChild003/virtualik-projects/releases/download/luma-v2.1/zz_Luma_F8.rpy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h4"/></svg>Just the .rpy</a>
+<a class="btn primary" download href="zz_Luma_F8.rpy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H5v20h14V7l-5-5v5h5M9 12h6m-6 4h4"/></svg>Download .rpy</a>
+<a class="btn" download href="Luma-2.4.zip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></svg>Download ZIP</a>
 </div>
-<div class="note">ZIP · 3.5 MB &nbsp; / &nbsp; RU + EN &nbsp; / &nbsp; <a href="https://github.com/VirtualChild003/virtualik-projects/releases/tag/luma-v2.1">Release notes ↗</a></div>
+<a class="film-link" href="#video"><span>▶</span>Watch the guide · 2:14</a><div class="note">ZIP · 2.6 MB &nbsp; / &nbsp; RU + EN &nbsp; / &nbsp; <a href="#updates">Release notes ↗</a></div>
 </div>
 <figure>
 <button class="shot" aria-label="Luma menu in English"><img width="1280" height="720" src="luma-menu-en.png" alt="Luma menu in English"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></svg></span></button>
@@ -33,20 +33,27 @@
 <button aria-pressed="false" data-image="luma-support-en.png" data-title="Luma support window">Support window</button>
 </figcaption></figure>
 </section>
+<section id="video" class="watch"><div class="guide"><div class="film-meta">LUMA 2.4　/　02:14　/　RU + EN</div><h2>Luma in action</h2><p>Choose a chapter to jump to that part of the walkthrough.</p><div class="chapters"><button type="button" data-seek="3.6"><span>0:03</span>Download and install</button>
+<button type="button" data-seek="19.2"><span>0:19</span>Money and undo</button>
+<button type="button" data-seek="43.2"><span>0:43</span>Search by value</button>
+<button type="button" data-seek="68.48"><span>1:08</span>Favorites and freeze</button>
+<button type="button" data-seek="81.6"><span>1:21</span>Choices and relationships</button>
+<button type="button" data-seek="108"><span>1:48</span>Scene gallery</button></div></div><div class="player"><video controls playsinline preload="none" width="1920" height="1080" poster="luma-cover.jpg" aria-label="Watch the guide" src="Luma-2.4-RenPy-Trainer.mp4"></video><div class="mediafiles"><a download href="Luma-2.4-RenPy-Trainer.mp4">Download video ↓</a><a href="Luma-2.4-RenPy-Trainer.ru.srt" download>RU · SRT</a><a href="Luma-2.4-RenPy-Trainer.en.srt" download>EN · SRT</a></div></div></section>
 <div class="grid"><article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h5m4 0h9M3 18h10m4 0h4M10 3v6m5 6v6M3 12h1m4 0h13M6 9v6"/></svg><h3>Custom categories</h3><p>Found your currency under x17? Use the pencil to label it “Tokens” and add it to Money.</p></article>
 <article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h4M15 4h4a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2h-4M12 2v20M6 14v2m12-7v7"/></svg><h3>Compare saves</h3><p>Pick two slots to see which numbers and flags changed between saves.</p></article>
-<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-6a5 5 0 0 0-5-5H4m4-4-4 4 4 4m4 1V9a5 5 0 0 1 5-5h3m-3-3 3 3-3 3"/></svg><h3>Choice feedback</h3><p>See up to four changes on screen after a choice. You can turn these hints off in settings.</p></article></div>
+<article><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-6a5 5 0 0 0-5-5H4m4-4-4 4 4 4m4 1V9a5 5 0 0 1 5-5h3m-3-3 3 3-3 3"/></svg><h3>Choice feedback</h3><p>Click your reply to see what changed. Select another reply to preview its possible effects when available.</p></article></div>
 <section class="section" id="install">
 <div><h2>How to install</h2><a class="link" href="luma-README-EN.txt">User guide ↗</a></div>
 <ol><li>Close the game. Download <code>zz_Luma_F8.rpy</code> or extract it from the ZIP.</li><li>Copy just this file into the <code>game</code> folder inside the visual novel’s directory. Replace the old copy when updating.</li><li>Start the novel and save in a separate slot. Press <kbd>F8</kbd> and select RU or EN at the top of the menu.</li></ol>
 </section>
+<section id="updates" class="section"><div><h2>New in 2.4</h2><a href="Luma-2.4-Search-RU-EN.txt" class="link" download>Search guide ↓</a></div><div><p>Relationships now groups stats by character. Last choice shows observed changes and can estimate alternative outcomes. Gallery mode is opt-in. The scanner recognizes more currencies, resources and inventory items.</p><p>If Luma misses a stat, select All and enter its value, such as =20. Choose Snapshot → Keep. Change the amount in the game and search the selection for the new value. Repeat if several matches remain.</p></div></section>
 <section class="section" id="faq">
 <div><h2>Frequently asked questions</h2></div>
 <div><details><summary>Which games work with Luma?</summary><p>Tested on Ren’Py 7.6.3 and 8.5.3. Available stats depend on the game’s scripts. Custom menus and delayed changes may be missed.</p></details><details><summary>How do I find an unknown stat?</summary><p>If you have 500 coins, search for =500 in All. Choose Snapshot → Keep, spend 100 coins in the game and search for =400 in the remaining results.</p></details><details><summary>Why can’t I compare an older slot?</summary><p>Some engines require you to load the first save, then select Compare → A → Current game. Load the second save and repeat for B in the same session.</p></details><details><summary>How do I keep my edits and remove Luma?</summary><p>Advance to the next line before saving. To uninstall, close the game and remove zz_Luma_F8.rpy and zz_Luma_F8.rpyc, if present, from game. Saved edits will remain.</p></details></div>
 </section>
 <section class="section" id="gallery">
 <div><h2>Scene gallery</h2></div>
-<div><p>Press F8 → Gallery → Unlock scenes → Done. Reopen the in-game gallery and choose a character. At the main menu, F8 opens the gallery settings directly.</p><p class="muted">The mode lasts until you quit the game. Click Turn off to restore normal restrictions. Luma does not mark the story as complete. It supports standard Ren’Py replays, images gated by viewing history and some custom collections, including Eden Chapter 5. Custom galleries may keep some scenes locked.</p></div>
+<div><p>Press F8 → Gallery → Unlock gallery and scenes → OK. Reopen the in-game gallery and choose a character. At the main menu, F8 opens the gallery settings directly.</p><p class="muted">The mode lasts until you quit the game. Click Turn off to restore normal restrictions. Luma does not mark the story as complete. It supports standard Ren’Py replays, images gated by viewing history and some custom collections, including Eden Chapter 5. Custom galleries may keep some scenes locked.</p></div>
 </section>
 <section class="section" id="hearts">
 <div><h2>How to set up hearts</h2><p class="muted">The menu, F8 button and hints scale with the game’s resolution from 720p to 4K.</p></div>

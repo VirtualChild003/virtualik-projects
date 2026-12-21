@@ -80,3 +80,20 @@ dialog button{top:12px;bottom:auto}
 @media(max-width:900px){nav{display:none}.hero{grid-template-columns:1fr;gap:36px;padding:50px 0 38px}.intro p{max-width:650px}.grid{grid-template-columns:1fr;gap:12px}article{padding-left:70px;position:relative}article svg{position:absolute;top:24px;left:23px}h3{margin-top:0}.section{grid-template-columns:1fr;gap:25px;padding:46px 0}}
 @media(max-width:540px){.brand{font-size:21px;gap:6px}.brand img{width:30px;height:30px}header .row{min-height:68px}.tools{gap:15px}.tools>a span{display:none}.lang a{padding:0 8px}h1{font-size:64px}.hero{padding-top:38px;gap:28px}.actions{gap:9px;margin:24px 0 10px}.btn{font-size:14px;padding:12px;flex-grow:1}.tabs{gap:15px;margin-top:13px}.tabs button{font-size:13px}.shot span{bottom:6px;right:6px;padding:2px 6px}.shot span svg{width:15px}article{padding:19px 15px 19px 56px}article svg{left:16px;top:22px;width:23px}article p,.note{font-size:14px}h3{font-size:18px}li{padding-left:43px}footer .row{gap:18px}footer .brand{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.film-link,.film-meta,.mediafiles a{color:var(--pink);font-weight:650}
+.film-link{display:inline-flex;align-items:center;gap:8px;margin:6px 0 11px}.film-link span{font-size:13px}
+.hero{padding:57px 0 42px}.actions{margin-top:22px}
+.watch{display:grid;grid-template-columns:1fr 1.94fr;align-items:center;gap:5%;padding:44px 0 50px;margin-bottom:24px;border-top:1px solid var(--edge)}
+.film-meta{font-size:13px;letter-spacing:1.6px;margin-bottom:9px}
+.watch h2{margin-bottom:10px}.watch p{color:var(--muted)}
+.chapters{display:grid;gap:3px;margin-top:18px}
+.chapters button{display:flex;align-items:baseline;gap:18px;padding:8px 10px;text-align:left;border-radius:8px;font-weight:600;line-height:1.35}
+.chapters span{font-variant-numeric:tabular-nums;color:var(--pink);font-size:14px}
+.chapters button:is(:hover,[aria-current]){background:#ff6ba316;color:#ffd2e6}
+.player{min-width:0}.player video{display:block;width:100%;height:auto;aspect-ratio:16/9;border:1px solid #ffffff26;border-radius:18px;background:#090710}
+.mediafiles{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:15px;font-size:15px;align-items:center}
+.mediafiles a:first-child{margin-right:auto}.film-link:hover,.mediafiles a:hover{color:white}
+@media(max-width:980px){.watch{grid-template-columns:1fr;gap:24px}.chapters{grid-template-columns:1fr 1fr}.watch{padding:28px 0}.hero{padding-top:36px}header nav{display:none}}
+@media(max-width:540px){.chapters{grid-template-columns:1fr;gap:0}.chapters button{padding:6px 0;gap:12px}.mediafiles{font-size:13px;gap:6px 13px}.btn{padding:11px 9px}.player video{border-radius:11px}.watch{gap:18px}.intro .note{font-size:13px}}
+

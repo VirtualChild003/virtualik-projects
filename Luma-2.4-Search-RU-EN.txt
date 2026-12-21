@@ -1,0 +1,34 @@
+Luma 2.4 by Virtualik
+Как найти переменную вручную
+
+Если Luma не нашла нужное значение автоматически, его можно найти по числу, которое видно в игре. Для этого не нужно знать название переменной.
+
+Пример с балансом в Finding Cloud 9
+
+1. Сохраните игру в отдельный слот. На счету 20 долларов.
+2. Нажмите F8 → «Все». Введите =20 в строку поиска без пробелов и знака валюты.
+3. Откройте «Снимок» → «Оставить». Число на кнопке показывает количество совпадений. «Оставить» ограничивает следующий поиск этими переменными.
+4. Закройте меню по F8 и измените баланс в игре. В учебном примере к 20 долларам прибавляется 200. Получается 220.
+5. Нажмите F8 и в том же отборе введите =220. Не переключайте вкладки между поисками. Если вышли из отбора, откройте «Снимок» → «Отбор».
+6. В ролике уже при первом поиске нашлась одна переменная, MoneyVar. Второй поиск подтвердил, что её значение меняется вместе с балансом. Если у вас осталось несколько строк, снова нажмите «Оставить», измените баланс в игре и поищите новое число.
+7. Нажмите на звезду рядом с выбранным параметром. Он появится в «Избранном». Чтобы изменить сумму, нажмите на число справа, введите новое значение и нажмите «Применить». Проверьте результат в игре.
+
+Если совпадений нет, сбросьте отбор через «Снимок», откройте «Все» и попробуйте «Глубокий поиск». Некоторые игры показывают округлённые или вычисляемые числа. Для них отдельной переменной с точным значением может не быть.
+
+
+Luma 2.4 by Virtualik
+How to find a variable by value
+
+If Luma doesn’t detect a stat automatically, search for the number you can see in the game. You don’t need to know the variable’s name.
+
+Example from Finding Cloud 9
+
+1. Make a separate save. The starting balance in this example is $20.
+2. Press F8, select All and type =20 in the search box. Leave out spaces and the currency symbol.
+3. Open Snapshot and click Keep. The number on the button is the match count. Keep limits the next search to those matches.
+4. Press F8 to close Luma. Earn or spend money in the game. In this staged example, a $200 reward brings the balance to $220.
+5. Press F8 and type =220 in the same selection. Stay on the same tab. If you leave the selection, open Snapshot and click Selection to return.
+6. In the video, only MoneyVar matched the first search. The second search confirms that it follows the balance. If several variables still match, click Keep again, change the balance in the game and repeat with the new amount.
+7. Click the star to add the selected variable to Favorites. To edit it, click the number on the right, enter a new amount and click Apply. Check the result in the game.
+
+If nothing matches, open Snapshot, click Clear selection and try Deep search under All. Some games display rounded or calculated values that have no matching variable.

@@ -1,0 +1,218 @@
+1
+00:00:00,000 --> 00:00:03,566
+Luma 2.4 — Ren’Py Trainer by Virtualik
+
+2
+00:00:03,600 --> 00:00:06,116
+Close the game. Open
+the Virtualik website.
+
+3
+00:00:06,150 --> 00:00:09,566
+Click Download .rpy to
+get zz_Luma_F8.rpy.
+
+4
+00:00:09,600 --> 00:00:12,116
+Open your visual novel’s
+installation folder.
+
+5
+00:00:12,150 --> 00:00:15,416
+Copy only zz_Luma_F8.rpy
+into its game folder.
+
+6
+00:00:15,450 --> 00:00:19,166
+Start the game and make a
+separate save before editing.
+
+7
+00:00:19,200 --> 00:00:22,366
+Start with $20. Press F8 to open Luma.
+
+8
+00:00:22,400 --> 00:00:24,966
+Select EN or RU at the top
+to change Luma’s language.
+
+9
+00:00:25,000 --> 00:00:27,366
+Open Money to find your balance.
+
+10
+00:00:27,400 --> 00:00:29,866
+Click the number to
+enter an exact amount.
+
+11
+00:00:29,900 --> 00:00:32,366
+Enter 2000 and click Apply
+to update the balance.
+
+12
+00:00:32,400 --> 00:00:35,216
+Pin the balance to
+the HUD and press F8.
+
+13
+00:00:35,250 --> 00:00:38,116
+The game and the HUD both show $2,000.
+
+14
+00:00:38,150 --> 00:00:40,716
+Open Luma again and click Undo.
+
+15
+00:00:40,750 --> 00:00:43,166
+Your balance is back to $20.
+
+16
+00:00:43,200 --> 00:00:47,966
+Can’t find a stat? Search
+for its current value.
+
+17
+00:00:48,000 --> 00:00:50,466
+Check your balance, then press F8.
+
+18
+00:00:50,500 --> 00:00:53,566
+In All, type =20 to match exactly 20.
+
+19
+00:00:53,600 --> 00:00:56,066
+Open Snapshot to filter
+the search results.
+
+20
+00:00:56,100 --> 00:00:58,316
+Click Keep to search only
+within these matches.
+
+21
+00:00:58,350 --> 00:01:00,546
+Close Luma and change
+the value in the game.
+
+22
+00:01:00,580 --> 00:01:03,086
+In this example, a $200 reward
+raises the balance to $220.
+
+23
+00:01:03,120 --> 00:01:06,496
+Press F8 and search the
+selection for =220.
+
+24
+00:01:06,530 --> 00:01:08,446
+Several matches? Repeat
+with another amount.
+
+25
+00:01:08,480 --> 00:01:10,466
+Only MoneyVar matches
+here. Click the star.
+
+26
+00:01:10,500 --> 00:01:12,686
+Find it again under Favorites.
+
+27
+00:01:12,720 --> 00:01:14,846
+Click Freeze to hold
+the balance at $220.
+
+28
+00:01:14,880 --> 00:01:16,856
+Open Frozen to see active locks.
+
+29
+00:01:16,890 --> 00:01:19,126
+Click Unfreeze to let
+the balance change.
+
+30
+00:01:19,160 --> 00:01:21,566
+The shortcut stays in Favorites.
+
+31
+00:01:21,600 --> 00:01:24,316
+Check possible effects
+before you choose.
+
+32
+00:01:24,350 --> 00:01:26,866
+Choose “Agree to help Hana out.”
+
+33
+00:01:26,900 --> 00:01:29,066
+Open the checked reply
+under Last choice.
+
+34
+00:01:29,100 --> 00:01:31,616
+Hana’s affection rose from 8 to 9.
+
+35
+00:01:31,650 --> 00:01:34,316
+Other outcomes are estimates.
+
+36
+00:01:34,350 --> 00:01:36,916
+Press F8 and select Relationships.
+
+37
+00:01:36,950 --> 00:01:40,266
+Search for Hana to see
+her stats together.
+
+38
+00:01:40,300 --> 00:01:42,816
+Click + to raise
+Affection by one point.
+
+39
+00:01:42,850 --> 00:01:45,616
+Click Apply to set Affection to 10.
+
+40
+00:01:45,650 --> 00:01:47,966
+Click Undo to return Affection to 9.
+
+41
+00:01:48,000 --> 00:01:50,366
+These gallery entries are locked.
+
+42
+00:01:50,400 --> 00:01:53,966
+Press F8 and select Gallery.
+
+43
+00:01:54,000 --> 00:01:57,416
+Click “Unlock gallery and scenes.”
+
+44
+00:01:57,450 --> 00:02:00,666
+Gallery mode is on. Click OK.
+
+45
+00:02:00,700 --> 00:02:02,766
+These gallery entries now show 100%.
+
+46
+00:02:02,800 --> 00:02:05,166
+Gallery mode ends when
+you quit the game.
+
+47
+00:02:05,200 --> 00:02:09,566
+Choose a chapter on the
+site to replay any step.
+
+48
+00:02:09,600 --> 00:02:14,366
+Switch between RU and EN
+for guides and updates.
+
