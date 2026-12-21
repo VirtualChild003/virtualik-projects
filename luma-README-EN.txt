@@ -34,3 +34,17 @@ Tested with Ren'Py 7.6.3 and 8.5.3. Games use different scripts. Some stats may 
 To uninstall, close the game and remove zz_Luma_F8.rpy and zz_Luma_F8.rpyc if present. Changes already saved in the game will remain.
 
 Support is optional. Support opens an information panel. Open DonationAlerts launches https://www.donationalerts.com/r/virtualik03 in your browser.
+
+Scene gallery
+
+Press F8 → Gallery → Unlock scenes → Done. Reopen the in-game gallery and choose a character. At the main menu, F8 opens the gallery settings directly.
+
+The mode lasts until you quit the game. Click Turn off to restore normal restrictions. Luma does not mark the story as complete. It supports standard Ren’Py replays, images gated by viewing history and some custom collections, including Eden Chapter 5. Custom galleries may keep some scenes locked.
+
+Hearts and menu size
+
+In Relationships, click ♥ next to a stat. If Luma cannot detect the scale, choose Manual, enter the thresholds separated by commas and click Save scale. Choose a level and click Apply. The menu, hints and F8 button scale with the game’s resolution from 720p to 4K.
+
+Report a bug
+
+If you find a problem or a bug, email olegfire.flame@gmail.com. Include the game title and version. Tell us what you did and what happened.
